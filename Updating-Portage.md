@@ -1,0 +1,1 @@
+Kubler builds images using a Gentoo and Portage. To update Portage run `kubler update`. After this, to rebuild images with the latest packages run `kubler build -c $namespace`. For example if you namespace is called `bestnamespace` run `kubler build -c bestnamespace`.
