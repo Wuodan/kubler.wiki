@@ -1,6 +1,6 @@
 > A 'Bub' in German is a boy.
 
-At the core ~~Kubler~~ Bubler is just a beginner, that, well, takes things apart ... and things are not necessarly operational once he puts things back together. He really does ~~not care that much~~ care a lot about the details because he wants to learn something. So what, some ~~people~~ boys just like to take things apart. Don't judge.
+At the core ~~Kubler~~ _Bubler_ is just a boy, that, well, takes things apart ... and things are not necessarly operational once he puts things back together. He really does ~~not care that much ...~~ _care a lot about the details because he wants to learn something._ So what, some ~~people~~ _boys_ just like to take things apart. Don't judge.
 
 # Goals
 
@@ -19,6 +19,12 @@ At the core ~~Kubler~~ Bubler is just a beginner, that, well, takes things apart
 1. main README.md: "Essentially enables [nested](https://github.com/docker/docker/issues/7115) docker builds"
 
 The referenced docker-issue is closed and Docker now supports [multi-stage-builds](https://docs.docker.com/develop/develop-images/multistage-build/). Is this the same as nested builds?
+
+1. Docker volumes
+
+One way to break kubler is to delete all docker volumes at the wrong time. How and when are those docker volumes used by kubler?
+
+The volumes have cryptic names like `15b3156f5122e8659513e9ca625db97be16713c815f1cdd30c4124e068faab94` and `docker volume inspect` is not helpful either. I would like to know how, when, and by which container each volume is used by kubler.
 
 
 # Plan
