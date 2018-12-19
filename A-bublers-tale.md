@@ -1,6 +1,6 @@
 > A 'Bub' in German is a boy.
 
-At the core ~~Kubler~~ Bubler is just a beginner, that, well, takes things apart ... and things are not necessarly operational once he puts things back together. He really does ~~not~~ care ~~that much~~ about the details because he wants to learn something. So what, some ~~people~~ boys just like to take things apart. Don't judge.
+At the core ~~Kubler~~ Bubler is just a beginner, that, well, takes things apart ... and things are not necessarly operational once he puts things back together. He really does ~~not care that much~~ care a lot about the details because he wants to learn something. So what, some ~~people~~ boys just like to take things apart. Don't judge.
 
 # My goals
 
