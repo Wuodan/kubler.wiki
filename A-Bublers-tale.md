@@ -39,9 +39,13 @@ export _arg_debug=on
 ## kubler/tmp
 Contains:
 * distfiles: like /usr/portage/distfiles
-* downloads: contains: portage-DATE.tar.xz stage3-ARCH-DATE.tzt.bz2
+* downloads: contains:
+  * portage-DATE.tar.xz
+  * stage3-ARCH-DATE.tzt.bz2
 * oci-registry: ??
-* packages: contains: armv7a-hardfp-musl armv7a-unknown-linux-gnueabihf-musl
+* packages: contains:
+  * armv7a-hardfp-musl
+  * armv7a-unknown-linux-gnueabihf-musl
 
 # Tasks
 
