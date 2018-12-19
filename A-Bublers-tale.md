@@ -56,14 +56,14 @@ Contains:
 # Tasks
 
 
-## New namespace: wuodan-arm
+## New namespace: bubler-armv7a
 **Config:** 
 
-* DEFAULT_BUILDER="wuodan-arm/bob"
+* DEFAULT_BUILDER="bubler-armv7a/bob"
 * BOB_MAKEOPTS=-j5 (for building on rpi3b+)
 
 
-## New builder: wuodan-arm/bob-musl
+## New builder: bubler-armv7a/bob-musl
 Need this or can we use kubler-namespace and configure it with variables?
 
 **Config:** build.conf
@@ -81,12 +81,12 @@ Need this or can we use kubler-namespace and configure it with variables?
 * FROM ${NAMESPACE}/bob-musl (no change)
 
 
-## New image: wuodan-arm/busybox
+## New image: bubler-armv7a/busybox
 
 Identical to kubler/busybox, but $NAMESPACE is different.
 
 
-## Build wuodan-arm/busybox
+## Build bubler-armv7a/busybox
 
 --> bootstrap kubler-gentoo/portage
 
@@ -108,8 +108,8 @@ Successfully tagged kubler-gentoo/portage:20181218
 
 > docker import - kubler-gentoo/stage3-armv7a_hardfp-musl-hardened:2018081
 
---> build image wuodan-arm/bob-musl-core
---> phase 2: build wuodan-arm/bob-musl-core:20181130
+--> build image bubler-armv7a/bob-musl-core
+--> phase 2: build bubler-armv7a/bob-musl-core:20181130
 Step 1/10 : FROM kubler-gentoo/stage3-armv7a_hardfp-musl-hardened
 Step 3/10 : RUN set -x && \
 				echo 'GENTOO_MIRRORS="http://distfiles.gentoo.org/"' >>
@@ -141,12 +141,12 @@ Step 8/10 : COPY acserver-push.sh /usr/local/bin/acserver-push
 Step 9/10 : COPY portage-git-sync.sh /usr/local/bin/portage-git-sync
 Step 10/10 : CMD ["/bin/bash"]
 
-Successfully tagged wuodan-arm/bob-musl-core:20181130
+Successfully tagged bubler-armv7a/bob-musl-core:20181130
 
-tag wuodan-arm/bob-musl-core:latest
---> build image wuodan-arm/bob-musl
+tag bubler-armv7a/bob-musl-core:latest
+--> build image bubler-armv7a/bob-musl
 --> phase 1: building root fs
-using wuodan-arm/bob-musl-core:20181130
+using bubler-armv7a/bob-musl-core:20181130
 
 
 
@@ -200,4 +200,4 @@ configure: error: /bin/sh config/config.sub armv7a-hardfp-musl failed
 
 
 
-fatal: Failed to run image wuodan-arm/bob-musl-core:20181130
+fatal: Failed to run image bubler-armv7a/bob-musl-core:20181130
